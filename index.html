@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <div id="box">
+            <div id="header">
+                <div class="elem">
+                      <h3 >Hit</h3>
+                      <div class="cont" id="hitval"><b>5</b></div>
+                </div>
+                <div class="elem" >
+                      <h3>Timer</h3>
+                    <div class="cont" id="timeval"><b>30</b></div>  
+                </div>
+                <div class="elem">
+                      <h3>Score</h3>
+                      <div class="cont" id="scoreval"><b>0</b></div>
+                </div>
+                <button onClick="location.reload()" class="refresh">&#x21bb</button>
+            </div>
+            <div id="pannel">
+               <div class="bubble"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
